@@ -1,113 +1,26 @@
 <!DOCTYPE html>
-<html lang="bn">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MEX TANIM ESPORTS — AI Agent Builder</title>
-<meta name="description" content="Free AI Agent Builder for MEX TANIM ESPORTS: WhatsApp, Telegram, Facebook and TikTok agents.">
-<style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#eafff5;color:#063b2a}
-a{color:#047857;text-decoration:none;font-weight:700}.wrap{max-width:1180px;margin:auto;padding:24px}
-header{position:sticky;top:0;z-index:5;background:rgba(234,255,245,.92);backdrop-filter:blur(10px);border-bottom:1px solid #a7f3d0}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.logo{font-size:22px;font-weight:900;letter-spacing:.5px}.logo span{color:#00a86b}
-.pill{display:inline-block;padding:6px 12px;border-radius:999px;background:#bbf7d0;color:#065f46;font-weight:800;font-size:13px;margin:3px}
-.hero{padding:64px 0 34px;text-align:center}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:14px 0}.hero p{font-size:19px;color:#166534;max-width:820px;margin:auto;line-height:1.7}
-.btn{border:0;cursor:pointer;background:#00a86b;color:white;padding:13px 20px;border-radius:14px;font-weight:900;box-shadow:0 10px 24px rgba(0,168,107,.25)}.btn:hover{background:#047857}.btn.ghost{background:white;color:#047857;border:1px solid #6ee7b7;box-shadow:none}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.card{background:white;border:1px solid #a7f3d0;border-radius:22px;padding:22px;box-shadow:0 12px 30px rgba(6,95,70,.08)}
-section{padding:34px 0}h2{font-size:32px;margin:0 0 8px}.sub{color:#166534;line-height:1.7;margin-bottom:20px}.live{color:#059669;font-weight:900}.planned{color:#b45309;font-weight:900}
-textarea,input,select{width:100%;padding:13px;border:1px solid #6ee7b7;border-radius:13px;font:inherit;background:#f0fff7;margin:6px 0 12px}label{font-weight:800}
-pre{white-space:pre-wrap;word-break:break-word;background:#052e22;color:#d1fae5;padding:22px;border-radius:18px;line-height:1.65;max-height:620px;overflow:auto;font-size:14px}
-table{width:100%;border-collapse:collapse;background:white;border-radius:16px;overflow:hidden}th,td{padding:13px;border-bottom:1px solid #d1fae5;text-align:left}th{background:#d1fae5}
-.kpi{font-size:34px;font-weight:900;color:#00a86b}.ok{background:#ecfdf5;border:1px dashed #34d399;padding:14px;border-radius:14px;min-height:52px;line-height:1.6}
-footer{text-align:center;padding:36px;color:#166534}@media(max-width:640px){.wrap{padding:16px}.hero{padding-top:36px}}
-</style>
-</head>
-<body>
-<header><div class="wrap nav"><div class="logo">MEX <span>TANIM ESPORTS</span></div><nav><a href="#command">Command</a> &nbsp; <a href="#agents">Agents</a> &nbsp; <a href="#brain">Brain</a> &nbsp; <a href="#models">Models</a> &nbsp; <a href="#master">Master Prompt</a></nav></div></header>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MEX AI Agent Builder — White Premium</title><meta name="description" content="MEX AI Agent Builder: voice command, single-prompt websites and agents, clone from link, GitHub and Netlify publishing, automations, API and Skill Hub.">
+<style>*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f7f8fa;color:#101828}a{color:#0b6e4f;text-decoration:none;font-weight:700}.wrap{max-width:1180px;margin:auto;padding:24px}header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid #e4e7ec}.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.logo{font-size:22px;font-weight:950;letter-spacing:.4px}.logo span{color:#00a86b}nav a{margin:0 8px;color:#344054}.hero{text-align:center;padding:72px 0 42px}.pill{display:inline-block;padding:7px 13px;margin:3px;border-radius:999px;background:#e6f7ef;color:#065f46;font-weight:800;font-size:13px}.hero h1{font-size:clamp(40px,6vw,72px);line-height:1.03;margin:18px 0}.hero p{max-width:840px;margin:auto;color:#475467;line-height:1.75;font-size:18px}.btn{display:inline-block;border:0;cursor:pointer;background:#00a86b;color:#fff;padding:14px 22px;border-radius:14px;font-weight:900;box-shadow:0 10px 26px rgba(0,168,107,.25);margin:6px}.btn.ghost{background:#fff;color:#101828;border:1px solid #d0d5dd;box-shadow:none}section{padding:38px 0}h2{font-size:clamp(28px,4vw,40px);margin:0 0 10px}.sub{color:#475467;line-height:1.7;margin:0 0 22px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}.card{background:#fff;border:1px solid #eaecf0;border-radius:22px;padding:24px;box-shadow:0 14px 36px rgba(16,24,40,.07)}.card h3{margin-top:0}.icon{font-size:34px}textarea,input,select{width:100%;padding:14px;border:1px solid #d0d5dd;border-radius:14px;font:inherit;background:#fff}label{font-weight:800;display:block;margin:14px 0 7px}pre{white-space:pre-wrap;word-break:break-word;background:#101828;color:#d1fae5;padding:22px;border-radius:18px;line-height:1.65;min-height:130px}.steps{counter-reset:s}.step{position:relative;padding-left:58px}.step:before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:20px;width:28px;height:28px;border-radius:50%;background:#00a86b;color:#fff;display:grid;place-items:center;font-weight:900}.note{background:#fff7e6;border:1px dashed #f0b429;border-radius:18px;padding:18px;line-height:1.7}footer{text-align:center;padding:38px;color:#667085}@media(max-width:640px){.wrap{padding:16px}nav{display:none}.hero{padding-top:42px}}</style></head>
+<body><header><div class="wrap nav"><div class="logo">MEX <span>AI AGENT BUILDER</span></div><nav><a href="#build">Build</a><a href="#clone">Clone</a><a href="#publish">Publish</a><a href="#automations">Automations</a><a href="#hub">API / Skill Hub</a><a href="#pack">Master Pack</a></nav></div></header>
 <main class="wrap">
-<div class="hero"><span class="pill">100% FREE</span><span class="pill">NO CARD</span><span class="pill">WHATSAPP + TELEGRAM LIVE</span>
-<h1>AI Agent Builder</h1><p>আসসালামু আলাইকুম স্যার। MEX TANIM ESPORTS-এর জন্য ফ্রি AI এজেন্ট তৈরি, পরিচালনা ও অটো-আপগ্রেড করার একটাই প্রফেশনাল ড্যাশবোর্ড। Slot booking, payment, CG group, accounting — সবকিছু সহজ বাংলায়, ছোট ও পরিষ্কার রিপ্লাইতে।</p>
-<p style="margin-top:22px"><a class="btn" href="#master">MASTER PROMPT কপি করুন</a> <a class="btn ghost" href="https://mextanimesports.github.io/mex-tanim-esports-accounting/">Accounting Website</a></p></div>
-
-<section id="command"><h2>🧠 Command Box — Brain Auto-Upgrade</h2><p class="sub">নতুন নিয়ম, অফার বা নির্দেশ লিখুন। Agent Brain নিজে থেকে নিয়মটি সাজিয়ে সব live agent-এ প্রয়োগের জন্য প্রস্তুত করবে।</p>
-<div class="card"><label for="cmd">Command / নির্দেশ</label><textarea id="cmd" rows="4" placeholder="উদাহরণ: আজ থেকে slot confirm হলে player-কে CG group rules পাঠাবে..."></textarea><button class="btn" onclick="upgradeBrain()">Brain Auto-Upgrade করুন</button><div id="cmdOut" class="ok" style="margin-top:14px">এখনো কোনো command দেওয়া হয়নি।</div></div></section>
-
-<section id="agents"><h2>🤖 Agents</h2><p class="sub">Live ও planned সব channel এক জায়গায়।</p><div class="grid" id="agentGrid">
-<div class="card"><h3>💬 WhatsApp Agent 1</h3><p class="live">● LIVE</p><p>Slot booking, payment ও customer reply.</p></div>
-<div class="card"><h3>💬 WhatsApp Agent 2</h3><p class="live">● LIVE</p><p>CG group support ও reminder.</p></div>
-<div class="card"><h3>💬 WhatsApp Agent 3</h3><p class="live">● LIVE</p><p>Backup / overflow customer support.</p></div>
-<div class="card"><h3>✈️ Telegram Agent</h3><p class="live">● LIVE</p><p>BotFather bot দিয়ে group ও inbox automation.</p></div>
-<div class="card"><h3>📘 Facebook Agent</h3><p class="planned">● PLANNED</p><p>Page inbox ও comment reply — পরবর্তী ধাপ।</p></div>
-<div class="card"><h3>🎵 TikTok Agent</h3><p class="planned">● PLANNED</p><p>Comment ও DM support — পরবর্তী ধাপ।</p></div>
-</div>
-<div class="card" style="margin-top:18px"><h3>➕ New Agent তৈরি করুন</h3><form onsubmit="addAgent(event)"><label>Agent-এর নাম</label><input id="aName" required placeholder="যেমন: WhatsApp Agent 4"><label>Channel</label><select id="aChan"><option>WhatsApp</option><option>Telegram</option><option>Facebook</option><option>TikTok</option></select><label>কাজ</label><input id="aJob" required placeholder="যেমন: Slot booking ও payment confirm"><button class="btn">Agent যোগ করুন</button></form></div></section>
-
-<section id="brain"><h2>📜 Brain Rules — এজেন্টের নিয়ম</h2><p class="sub">সব agent এই নিয়ম মেনে উত্তর দেবে।</p><div class="grid">
-<div class="card"><h3>সম্বোধন ও ভাষা</h3><p>Customer-কে <b>“স্যার”</b> ও <b>“আপনি”</b> বলে সম্বোধন করবে। Standard Bengali-তে ছোট, ভদ্র ও পরিষ্কার reply দেবে। অপ্রয়োজনীয় লম্বা কথা নয়।</p></div>
-<div class="card"><h3>💳 Payment</h3><p>Slot নিতে হলে <b>Send Money</b> করতে হবে এই নম্বরে:</p><p class="kpi" style="font-size:26px">01611657757</p><p>Payment-এর screenshot পাঠালে slot confirm করা হবে।</p></div>
-<div class="card"><h3>🎮 Slot Confirmation Form</h3><p>নাম / Team Name<br>WhatsApp নম্বর<br>Match / Slot সময়<br>Entry Fee<br>Payment Screenshot</p></div>
-<div class="card"><h3>👥 CG Group Rules</h3><p>সময়মতো room-এ join করুন। Hack / team-up নিষেধ। গালাগালি ও spam নিষেধ। Admin-এর সিদ্ধান্তই চূড়ান্ত।</p></div>
-<div class="card"><h3>🧮 Accounting Formula</h3><p><b>Profit = Slots × Entry Fee − Prize Pool</b></p><p><a href="https://mextanimesports.github.io/mex-tanim-esports-accounting/">Accounting Website খুলুন →</a></p></div>
-<div class="card"><h3>🔐 Safety</h3><p>কোনো secret, token বা password কখনো customer-কে পাঠানো যাবে না। সন্দেহ হলে admin-কে জানাতে হবে।</p></div>
-</div>
-<div class="card" style="margin-top:18px"><h3>Profit Calculator</h3><label>Slots</label><input id="slots" type="number" value="48"><label>Entry Fee (৳)</label><input id="fee" type="number" value="100"><label>Prize Pool (৳)</label><input id="prize" type="number" value="3000"><button class="btn" onclick="calc()">Profit হিসাব করুন</button><p id="profit" class="kpi"></p></div></section>
-
-<section id="models"><h2>🆓 Free AI Models — Fallback Chain</h2><p class="sub">একটি model বন্ধ বা limit শেষ হলে পরেরটি নিজে থেকে চালু হবে। সবই free tier, কোনো card লাগবে না।</p>
-<table><tr><th>Order</th><th>Provider</th><th>ভূমিকা</th></tr>
-<tr><td>1</td><td><b>Groq</b></td><td>Primary — সবচেয়ে দ্রুত reply</td></tr>
-<tr><td>2</td><td><b>Gemini</b></td><td>Fallback — লম্বা ও স্মার্ট উত্তর</td></tr>
-<tr><td>3</td><td><b>Cerebras</b></td><td>Fallback — high-speed inference</td></tr>
-<tr><td>4</td><td><b>OpenRouter</b></td><td>Last fallback — free models</td></tr></table></section>
-
-<section id="master"><h2>👑 MASTER PROMPT</h2><p class="sub">নিচের পুরো prompt-টি কপি করে যেকোনো AI builder-এ দিলে প্রথম থেকে শেষ পর্যন্ত পুরো free agent system আবার তৈরি / upgrade করা যাবে।</p>
-<button class="btn" onclick="copyMaster()">📋 MASTER PROMPT কপি করুন</button> <span id="copyMsg" class="live"></span>
-<pre id="masterText">MASTER PROMPT — MEX TANIM ESPORTS FREE AI AGENT SYSTEM (First to Last)
-
-You are my expert AI agent builder. Build, recreate or upgrade the complete MEX TANIM ESPORTS AI agent system from first to last, step by step, and keep working until everything is live and tested.
-
-STRICT RULES
-1. 100% FREE only. No paid plan, no card, no trial that needs a card. If a step asks for payment, stop and use a free alternative.
-2. Never expose, print or publish any secret, token, password or private phone number. Keep all keys only in environment variables / secret storage.
-3. Reply style for customers: address them as \"sir\" and \"apni\", standard Bengali, short, polite and clear replies.
-4. Do not delete or modify any existing repository, website or agent without my permission. Always create new or upgrade safely with backup.
-
-CHANNELS TO BUILD
-A. WhatsApp (3 agents, LIVE): Use Baileys linked-device connection (QR / pairing code). Agent 1: slot booking + payment. Agent 2: CG group support + reminders. Agent 3: backup / overflow support. Auto-reconnect, session saved safely, human handover keyword for admin.
-B. Telegram (LIVE): Create the bot with BotFather, connect webhook to the backend, support private chat and group commands (/start, /slot, /payment, /rules, /help).
-C. Facebook (PLANNED): Page inbox + comment auto-reply using only official free tools/APIs available; if approval is needed, prepare everything and tell me exactly what to approve.
-D. TikTok (PLANNED): Comment/DM support using only official free options; prepare templates and workflow, never use unsafe unofficial automation that risks the account.
-
-BACKEND (FREE)
-- Cloudflare Worker as the central brain/API (free tier): receives WhatsApp/Telegram/Facebook/TikTok messages, applies Brain Rules, calls AI models, returns replies, logs bookings.
-- AI fallback chain, in order: 1) Groq (primary, fastest) 2) Gemini 3) Cerebras 4) OpenRouter free models. If one fails or hits limit, automatically try the next. Cache common answers to save quota.
-- Free storage only (e.g. Cloudflare KV/D1 free tier or GitHub) for slots, bookings, templates and logs. No paid database.
-
-BRAIN RULES (apply to every agent)
-- Greet politely, use \"sir/apni\", standard Bengali, short replies.
-- Slot booking flow: ask match/time, then send payment instruction: Send Money to 01611657757, ask for payment screenshot, then collect the Slot Confirmation Form: Name/Team Name, WhatsApp number, Match/Slot time, Entry Fee, Payment Screenshot. Only confirm the slot after payment proof.
-- CG group rules message: join the room on time; no hack, no team-up, no abuse, no spam; admin decision is final. Send these rules after slot confirmation and before match start (CG automation: reminder, room ID/password only to confirmed players, result and prize message after match).
-- Accounting: Profit = Slots x Entry Fee - Prize Pool. Record every match (date, slots, entry fee, prize pool, profit) and connect/sync with the accounting website: https://mextanimesports.github.io/mex-tanim-esports-accounting/
-- If unsure, abusive, refund or dispute: do not argue; politely escalate to admin with a summary.
-
-TEMPLATES TO CREATE
-Welcome, Slot Available, Slot Full, Payment Instruction, Payment Received, Slot Confirmed, CG Group Rules, Match Reminder, Room Details (confirmed only), Result/Prize, Refund Escalation, Thank You. Keep each template short, in standard Bengali, with sir/apni address.
-
-DASHBOARD / WEBSITE
-- Maintain the free GitHub Pages Agent Builder page (mint-green SaaS style, Bengali/English) with: Command Box (brain auto-upgrade), Agents list (WhatsApp 3 + Telegram live, Facebook/TikTok planned, new agent form), Brain Rules, Free AI Models fallback chain, Accounting link, and this MASTER PROMPT with a copy button.
-- Command Box behaviour: when I give a new rule/offer, update the Brain Rules, templates and all live agents, then confirm what changed.
-
-BUILD ORDER (first to last)
-1. Confirm free accounts/tools. 2. Set up Cloudflare Worker brain + fallback chain + test reply. 3. Connect Telegram BotFather bot + test. 4. Connect WhatsApp Baileys linked devices (3 agents) + test. 5. Add slot/payment/CG/accounting automation + templates. 6. Prepare Facebook and TikTok. 7. Publish/update GitHub Pages dashboard. 8. Full test: booking, payment, confirmation, CG reminder, accounting entry, fallback when primary model is off. 9. Final report with live links, what is live/planned, and next steps.
-
-Always keep it free, safe and simple. Start now and do not stop until the system is live or you hit a step only I can do (login, QR scan, OTP, approval) — then tell me exactly that one step.</pre></section>
-</main>
-<footer>MEX TANIM ESPORTS © 2026 • Free AI Agent Builder • WhatsApp + Telegram Live • Facebook + TikTok Planned</footer>
+<div class="hero"><span class="pill">WHITE PREMIUM</span><span class="pill">VOICE COMMAND</span><span class="pill">OWNER-ONLY</span><h1>Build websites &amp; AI agents from one prompt.</h1><p>Describe your idea by voice or text. MEX AI Agent Builder plans the pages, agent brain, skills, automations and publishing steps — then prepares a clean file pack ready for GitHub Pages or Netlify.</p><p style="margin-top:24px"><a class="btn" href="#build">Start building</a><a class="btn ghost" href="#pack">Get the master prompt pack</a></p></div>
+<section><div class="grid">
+<div class="card"><div class="icon">🎙️</div><h3>Voice Command</h3><p>Speak your idea and turn it into a structured build brief, pages, features and agent instructions.</p></div>
+<div class="card"><div class="icon">✨</div><h3>Single-Prompt Website / Agent</h3><p>One clear prompt creates the concept, copy, sections, agent rules and launch checklist.</p></div>
+<div class="card"><div class="icon">🔗</div><h3>Clone From Link</h3><p>Paste a reference link and recreate the layout style and structure with your own original content.</p></div>
+<div class="card"><div class="icon">🚀</div><h3>GitHub / Netlify Publish</h3><p>Prepare index.html and assets, commit to GitHub, enable Pages, or deploy the same pack on Netlify.</p></div>
+</div></section>
+<section id="build"><h2>🎙️ Voice + Single-Prompt Builder</h2><p class="sub">Type or dictate your idea, choose the output, then generate a ready-to-use master prompt.</p><div class="card"><label for="idea">Your idea</label><textarea id="idea" rows="4" placeholder="Example: A premium website and WhatsApp agent for my esports tournament business..."></textarea><label for="type">Build type</label><select id="type"><option>Website + AI Agent</option><option>Website only</option><option>AI Agent only</option><option>Subscription / sales site</option></select><p><button class="btn" onclick="makePrompt()">Generate master prompt</button><button class="btn ghost" onclick="startVoice()">🎙️ Voice command</button><button class="btn ghost" onclick="copyOut()">Copy output</button></p><pre id="out">Your generated master prompt will appear here.</pre></div></section>
+<section id="clone"><h2>🔗 Clone From Link</h2><p class="sub">Use a reference responsibly: copy structure and inspiration, never someone else's private content, branding or code.</p><div class="card"><label for="link">Reference link</label><input id="link" placeholder="https://example.com"><p><button class="btn" onclick="clonePrompt()">Create clone brief</button></p><pre id="cloneOut">Paste a link to create a layout, section and feature brief.</pre></div></section>
+<section id="publish"><h2>🚀 Publish on GitHub or Netlify</h2><div class="grid steps"><div class="card step"><h3>Generate</h3><p>Create the master prompt and file pack: index.html, styles, scripts and assets.</p></div><div class="card step"><h3>Commit</h3><p>Upload the files to a public GitHub repository on the main branch.</p></div><div class="card step"><h3>Enable Pages</h3><p>Open Settings → Pages, choose Deploy from a branch, main / root, and save.</p></div><div class="card step"><h3>Or use Netlify</h3><p>Drag the same folder into Netlify Drop or connect the GitHub repository for automatic deploys.</p></div></div></section>
+<section id="automations"><h2>⚙️ Automations</h2><div class="grid"><div class="card"><h3>Customer replies</h3><p>Instant answers, booking help, reminders and follow-ups across your channels.</p></div><div class="card"><h3>Lead capture</h3><p>Collect name, phone, service and order details in a tidy, consistent format.</p></div><div class="card"><h3>Order &amp; payment flow</h3><p>Guide customers through checkout, payment confirmation and pending-approval status.</p></div><div class="card"><h3>Reports</h3><p>Summaries for sales, bookings, support questions and daily activity.</p></div></div></section>
+<section id="hub"><h2>🧩 API / Skill Hub</h2><p class="sub">Connect only the skills your agent needs. Keep every key private — never place secrets, tokens or passwords in public files.</p><div class="grid"><div class="card"><h3>Messaging skills</h3><p>WhatsApp, Telegram, Facebook and TikTok customer support flows.</p></div><div class="card"><h3>Website skills</h3><p>Pages, forms, checkout sections, FAQs, pricing and demo flows.</p></div><div class="card"><h3>Business skills</h3><p>Booking, accounting, inventory notes, offers and customer records.</p></div><div class="card"><h3>API connections</h3><p>Connect approved APIs through secure server-side settings, never in public HTML.</p></div></div></section>
+<section id="pack"><h2>👑 Master Prompt + File Pack</h2><div class="card"><p>Every build includes:</p><ul><li>Master prompt with role, rules, tone and safety limits</li><li>Single-page index.html with premium responsive design</li><li>Sections for hero, features, pricing, demo, FAQ and checkout</li><li>Publishing checklist for GitHub Pages and Netlify</li><li>Automation and API / Skill Hub plan</li></ul><div class="note"><strong>Owner-only:</strong> This builder is for the owner of MEX. Do not share private credentials, tokens or account access with anyone.</div></div></section>
+</main><footer>MEX AI Agent Builder — White Premium • Voice • Prompt • Clone • Publish • Automate</footer>
 <script>
-function upgradeBrain(){var v=document.getElementById('cmd').value.trim();document.getElementById('cmdOut').innerHTML=v?('✅ স্যার, Brain Auto-Upgrade প্রস্তুত: <b>'+v.replace(/</g,'&lt;')+'</b><br>এই নিয়মটি WhatsApp 3 + Telegram live agent-এ প্রয়োগের জন্য সাজানো হয়েছে।'):'⚠️ স্যার, আগে command লিখুন।';}
-function addAgent(e){e.preventDefault();var n=document.getElementById('aName').value,c=document.getElementById('aChan').value,j=document.getElementById('aJob').value;var d=document.createElement('div');d.className='card';d.innerHTML='<h3>'+c+' — '+n.replace(/</g,'&lt;')+'</h3><p class="planned">● PLANNED</p><p>'+j.replace(/</g,'&lt;')+'</p>';document.getElementById('agentGrid').appendChild(d);e.target.reset();}
-function calc(){var s=+document.getElementById('slots').value||0,f=+document.getElementById('fee').value||0,p=+document.getElementById('prize').value||0;document.getElementById('profit').textContent='Profit = ৳'+(s*f-p).toLocaleString();}
-function copyMaster(){var t=document.getElementById('masterText').innerText;navigator.clipboard.writeText(t).then(function(){document.getElementById('copyMsg').textContent='✅ কপি হয়েছে স্যার!';});}
-calc();
-</script>
-</body>
-</html>
+function makePrompt(){var i=document.getElementById('idea').value.trim()||'my new business';var t=document.getElementById('type').value;document.getElementById('out').textContent='MASTER PROMPT\nBuild a premium '+t+' for: '+i+'\n\nRequirements: modern white design, mobile-first, clear hero, features, pricing, demo, FAQ, checkout/CTA, automations, API/Skill Hub plan, GitHub Pages and Netlify publishing steps. Use original content only. Never include secrets, tokens, passwords or private numbers in public files.'}
+function clonePrompt(){var l=document.getElementById('link').value.trim()||'(paste a link first)';document.getElementById('cloneOut').textContent='CLONE BRIEF\nReference: '+l+'\nAnalyse layout, sections, spacing, colours and user flow. Recreate the structure with original MEX branding, original copy and improved premium design. Do not copy private content or code.'}
+function copyOut(){navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('out').textContent)}
+function startVoice(){var R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R){alert('Voice command is not supported in this browser. Please type your idea.');return}var r=new R();r.lang='en-US';r.onresult=function(e){document.getElementById('idea').value=e.results[0][0].transcript;makePrompt()};r.start()}
+</script></body></html>
